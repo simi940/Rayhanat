@@ -1,0 +1,73 @@
+body{
+    background-color: hsl(217, 54%, 11%);
+    display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 95vh;
+    border-radius: 300px;
+}
+.equill{
+   background-color: hsl(216, 50%, 16%);
+   padding: 20px;
+   width: 370px;
+}
+.equilibrium{
+    width: 100%;
+    border-radius: 5px;
+}
+.thereum{
+    width:10px ;
+
+}
+.our{
+    color:  hsl(218, 68%, 67%);
+}
+.thereum{
+ display: flex; 
+ align-items: center;
+
+}
+.ethereum{
+    width: 10px;
+}
+.o{
+    color: rgb(63, 185, 241)
+}
+.icon{
+    display: flex;
+
+}
+.image{
+  display: flex; 
+  gap: 10px; 
+}
+.avatar{
+    width: 20px; 
+    border: 1px solid white;
+    border-radius: 50px;
+    
+}
+.H{
+    color: white;
+}
+.days{
+    color:  hsl(216, 92%, 85%);
+}
+.jules{
+    color: white;
+}
+.create{
+    color:  hsl(215, 55%, 75%);
+}
+.div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+        margin-bottom: 30px;
+    border-bottom:1px solid rgb(109, 108, 108);
+    padding-bottom: 20px;
+}
+.clock{
+    width: 15px;
+    height: 15px;
+}
